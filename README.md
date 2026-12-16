@@ -13,10 +13,12 @@
 SmartSpend is a MERN stack-based Expense Tracker application designed to help users manage their daily expenses efficiently.
 
 Users can add, view, update, and delete expense records. The application stores expense information in MongoDB and provides a simple, user-friendly React interface.
+
 🌐 Live Demo
 
-- Frontend: https://smart-spend-nine-liard.vercel.app
-- Backend API: https://smartspend-backend-7mhl.onrender.com
+- Frontend (Live Website): https://smart-spend-nine-liard.vercel.app
+- Backend (API): https://smartspend-backend-7mhl.onrender.com
+- Backend Health Check: https://smartspend-backend-7mhl.onrender.com/api/health
 - GitHub Repository: https://github.com/Azmat-Tamkeen/SmartSpend
 
 ## ✨ 2. Features
