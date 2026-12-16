@@ -28,25 +28,29 @@ CSS| User interface styling
 Vite| Frontend development tool
 
 4. Project Structure
-    SmartSpend/
-    ├── backend/
-    │   ├── config/
-    │   │   └── db.js
-    │   ├── models/
-    │   │   └── Expense.js
-    │   ├── controllers/
-    │   │   └── expenseController.js
-    │   ├── routes/
-    │   │   └── expenseRoutes.js
-    │   ├── server.js
-    │   └── package.json
-    │
-    ├── frontend/
-    │   ├── src/
-    │   └── package.json
-    │
-    ├── .gitignore
-    └── README.md
+
+   4. Project Structure
+
+SmartSpend/
+|
+|-- backend/
+|   |-- config/
+|   |   |-- db.js
+|   |-- models/
+|   |   |-- Expense.js
+|   |-- controllers/
+|   |   |-- expenseController.js
+|   |-- routes/
+|   |   |-- expenseRoutes.js
+|   |-- server.js
+|   |-- package.json
+|
+|-- frontend/
+|   |-- src/
+|   |-- package.json
+|
+|-- .gitignore
+|-- README.md
 
 5. Installation and Setup
 
