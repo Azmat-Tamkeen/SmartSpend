@@ -1,20 +1,12 @@
 # 💰 SmartSpend – Expense Tracker
 
 <p align="center">
-  **A Simple and Efficient Personal Expense Management Application**
-
-  Built with the MERN Stack
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Express.js-Backend-black?logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-Runtime-339933?logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white" alt="Vite" />
 </p>
-
-<p align="center">
-  ![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white)
-  ![Express](https://img.shields.io/badge/Express.js-Backend-black?logo=express)
-  ![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)
-  ![Node.js](https://img.shields.io/badge/Node.js-Runtime-339933?logo=node.js)
-  ![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite)
-</p>
-
----
 
 ## 📌 1. Project Overview
 
