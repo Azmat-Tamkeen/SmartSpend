@@ -16,7 +16,7 @@ Users can add, view, update, and delete expense records. The application stores 
 🌐 Live Demo
 
 - Frontend: https://smart-spend-nine-liard.vercel.app
-- Backend: https://smartspend-backend-7mhl.onrender.com
+- Backend API: https://smartspend-backend-7mhl.onrender.com
 - GitHub Repository: https://github.com/Azmat-Tamkeen/SmartSpend
 
 ## ✨ 2. Features
