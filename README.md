@@ -171,15 +171,15 @@ CodeZero AI was used as an AI development assistant during the SmartSpend develo
 
 ## 📸 10. Screenshots
 
-Application screenshots can be added here to demonstrate the working project.
+### SmartSpend Dashboard
+![Dashboard](screenshots/dashboard.png)
 
-### Suggested Screenshots
+### Add Expense
+![Add Expense](screenshots/add-expense.png)
 
-1. SmartSpend dashboard.
-2. Add expense form.
-3. Expense list.
-4. Edit expense functionality.
-5. MongoDB database collection.
+### Expense List
+![Expense List](screenshots/expense-list.png)
+
 
 *Screenshots can be added here as the project images become available.*
 
