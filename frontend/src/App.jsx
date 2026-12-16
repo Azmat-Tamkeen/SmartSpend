@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://localhost:5000/api/expenses";
+const API = "https://smartspend-backend-7mhl.onrender.com/api/expenses";
 
 function App() {
   const [expenses, setExpenses] = useState([]);
